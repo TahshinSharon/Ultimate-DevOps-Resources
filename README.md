@@ -226,6 +226,8 @@ The industry-standard Infrastructure as Code tool for provisioning cloud resourc
 
 - **Terraform Fundamentals** — what Terraform is, Terraform vs other IaC tools (CloudFormation, Ansible, Pulumi), how Terraform works (write → init → plan → apply → destroy), and HCL basics (blocks, arguments, data types, references).
 - **Terraform Basics** — installing the CLI, the core workflow (`init`, `validate`, `fmt`, `plan`, `apply`, `destroy`), providers (plugins, authentication, multi-provider), resources (block syntax, common AWS resources, implicit and explicit dependencies), variables and outputs (types, `.tfvars`, environment variables, sensitive outputs), and Terraform state (local vs remote, S3 backend, state commands, best practices).
+- **Terraform Intermediate** — data sources, locals, meta-arguments (`count`, `for_each`, `lifecycle`), expressions and functions, dynamic blocks, modules, workspaces, provisioners, CI/CD pipelines, and best practices.
+- **Common Interview Questions** — 50 Terraform interview questions (10 Easy · 20 Medium · 20 Hard) from a DevOps interview perspective.
 
 → [Open the Terraform notes](./7.%20Terraform/README.md)
 
