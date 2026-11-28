@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Sections-2-blue?style=flat-square" alt="Sections">
+  <img src="https://img.shields.io/badge/Sections-10-blue?style=flat-square" alt="Sections">
   <img src="https://img.shields.io/badge/Level-Beginner→Intermediate-orange?style=flat-square" alt="Level">
   <img src="https://img.shields.io/badge/Status-Actively%20Updated-brightgreen?style=flat-square" alt="Status">
 </p>
@@ -53,6 +53,82 @@
   - [Deploy an App Using Kubectl](#deploy-an-app-using-kubectl)
   - [Viewing Pods and Nodes](#viewing-pods-and-nodes)
   - [Expose Your App Publicly](#expose-your-app-publicly)
+- [Pods](#pods)
+  - [One Shot Revision](#one-shot-revision-2)
+  - [Pod Anatomy](#pod-anatomy)
+  - [Pod Lifecycle](#pod-lifecycle)
+  - [Pod YAML](#pod-yaml)
+  - [Multi-Container Pods](#multi-container-pods)
+  - [Init Containers](#init-containers)
+  - [Static Pods](#static-pods)
+  - [Useful Pod Commands](#useful-pod-commands)
+- [Deployments](#deployments)
+  - [One Shot Revision](#one-shot-revision-3)
+  - [What is a Deployment](#what-is-a-deployment)
+  - [Deployment YAML](#deployment-yaml)
+  - [Deployment Strategies](#deployment-strategies)
+  - [Scaling](#scaling)
+  - [Rolling Updates](#rolling-updates)
+  - [Rollbacks](#rollbacks)
+  - [Useful Deployment Commands](#useful-deployment-commands)
+- [Services Deep Dive](#services-deep-dive)
+  - [One Shot Revision](#one-shot-revision-4)
+  - [Service YAML](#service-yaml)
+  - [Endpoints](#endpoints)
+  - [Headless Services](#headless-services)
+  - [DNS for Services](#dns-for-services)
+  - [ExternalName Services](#externalname-services)
+- [Namespaces](#namespaces)
+  - [One Shot Revision](#one-shot-revision-5)
+  - [Default Namespaces](#default-namespaces)
+  - [Creating and Using Namespaces](#creating-and-using-namespaces)
+  - [Namespace YAML](#namespace-yaml)
+  - [Switching Context Namespace](#switching-context-namespace)
+  - [Resource Quotas](#resource-quotas)
+  - [LimitRange](#limitrange)
+  - [Useful Namespace Commands](#useful-namespace-commands)
+- [ConfigMaps](#configmaps)
+  - [One Shot Revision](#one-shot-revision-6)
+  - [What is a ConfigMap](#what-is-a-configmap)
+  - [Creating ConfigMaps](#creating-configmaps)
+  - [Using ConfigMaps as Environment Variables](#using-configmaps-as-environment-variables)
+  - [Using ConfigMaps as Volumes](#using-configmaps-as-volumes)
+  - [Updating ConfigMaps](#updating-configmaps)
+  - [Useful ConfigMap Commands](#useful-configmap-commands)
+- [Secrets](#secrets)
+  - [One Shot Revision](#one-shot-revision-7)
+  - [What is a Secret](#what-is-a-secret)
+  - [Secret Types](#secret-types)
+  - [Creating Secrets](#creating-secrets)
+  - [Using Secrets as Environment Variables](#using-secrets-as-environment-variables)
+  - [Using Secrets as Volumes](#using-secrets-as-volumes)
+  - [Best Practices](#best-practices)
+  - [Useful Secret Commands](#useful-secret-commands)
+- [Volumes](#volumes)
+  - [One Shot Revision](#one-shot-revision-8)
+  - [Why Volumes](#why-volumes)
+  - [Volume Types Overview](#volume-types-overview)
+  - [emptyDir](#emptydir)
+  - [hostPath](#hostpath)
+  - [PersistentVolumes](#persistentvolumes)
+  - [PersistentVolumeClaims](#persistentvolumeclaims)
+  - [StorageClass](#storageclass)
+  - [Full PV PVC Pod Example](#full-pv-pvc-pod-example)
+  - [Useful Volume Commands](#useful-volume-commands)
+- [Helm](#helm)
+  - [One Shot Revision](#one-shot-revision-9)
+  - [What is Helm](#what-is-helm)
+  - [Helm vs kubectl](#helm-vs-kubectl)
+  - [Install Helm](#install-helm)
+  - [Helm Architecture](#helm-architecture)
+  - [Chart Structure](#chart-structure)
+  - [Helm Repositories](#helm-repositories)
+  - [Installing Charts](#installing-charts)
+  - [Upgrading and Rollback](#upgrading-and-rollback)
+  - [Uninstalling](#uninstalling)
+  - [Templating Basics](#templating-basics)
+  - [Creating Your Own Chart](#creating-your-own-chart)
+  - [Useful Helm Commands](#useful-helm-commands)
 - [Conclusion](#conclusion)
 - [References](#references)
 
@@ -1121,15 +1197,21 @@ Kubernetes is the industry-standard platform for running containerized workloads
         Application Running & Healthy
 ```
 
-**Key takeaways so far:**
+**Key takeaways:**
 
 - Kubernetes declares **desired state** and continuously reconciles the cluster to match it.
 - The **control plane** stores state and makes decisions; **worker nodes** run workloads.
 - The **API Server** is the single entry point — all components speak through it.
 - Docker builds and runs containers; Kubernetes **orchestrates** them at scale.
 - Use **kind** for local development and **kubeadm** for production cluster bootstrapping.
-
-More sections (Pods, Deployments, Services, Namespaces, ConfigMaps, Secrets, Volumes, Helm) will be added here as they are completed.
+- **Pods** are the smallest deployable unit — one or more containers sharing a network namespace.
+- **Deployments** manage ReplicaSets to maintain desired replica count with rolling updates and rollbacks.
+- **Services** provide stable DNS names and load-balanced access to pods regardless of their IP.
+- **Namespaces** isolate resources within a cluster; ResourceQuotas and LimitRanges enforce limits per namespace.
+- **ConfigMaps** decouple non-sensitive configuration from container images.
+- **Secrets** store sensitive data (base64 encoded); protect them with RBAC and encryption at rest.
+- **Volumes** solve container ephemerality — PVs/PVCs provide durable, cluster-managed storage.
+- **Helm** is the Kubernetes package manager — charts bundle all manifests for repeatable installs and upgrades.
 
 ---
 
