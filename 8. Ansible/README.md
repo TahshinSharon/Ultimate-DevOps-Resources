@@ -36,6 +36,8 @@
   <a href="../6. Kubernetes/README.md"><b>Kubernetes Notes</b></a>
   &nbsp;·&nbsp;
   <a href="../7. Terraform/README.md"><b>Terraform Notes</b></a>
+  &nbsp;·&nbsp;
+  <a href="../9. ArgoCD/README.md"><b>ArgoCD Notes</b></a>
 </p>
 
 ---

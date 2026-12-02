@@ -14,7 +14,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Actively%20Updated-brightgreen?style=flat-square" alt="Status">
-  <img src="https://img.shields.io/badge/Topics-8-blue?style=flat-square" alt="Topics">
+  <img src="https://img.shields.io/badge/Topics-9-blue?style=flat-square" alt="Topics">
   <img src="https://img.shields.io/badge/Made%20For-DevOps%20Prep-orange?style=flat-square" alt="Made For">
 </p>
 
@@ -36,6 +36,8 @@
   <a href="./7. Terraform/README.md"><b>Terraform Notes</b></a>
   &nbsp;·&nbsp;
   <a href="./8. Ansible/README.md"><b>Ansible Notes</b></a>
+  &nbsp;·&nbsp;
+  <a href="./9. ArgoCD/README.md"><b>ArgoCD Notes</b></a>
 </p>
 
 ---
@@ -54,6 +56,7 @@
   - [Kubernetes](#kubernetes)
   - [Terraform](#terraform)
   - [Ansible](#ansible)
+  - [ArgoCD](#argocd)
 - [Conventions](#conventions)
 - [Contributing / Personal Use](#contributing--personal-use)
 - [References](#references)
@@ -91,8 +94,10 @@ DevOps-Preparation/
 │   └── README.md               ← Pods, Deployments, Services, Namespaces, kubectl, Helm, ...
 ├── 7. Terraform/
 │   └── README.md               ← Providers, resources, variables, state, modules, workspaces, ...
-└── 8. Ansible/
-    └── README.md               ← Inventory, ad-hoc commands, playbooks, roles, vault, galaxy, ...
+├── 8. Ansible/
+│   └── README.md               ← Inventory, ad-hoc commands, playbooks, roles, vault, galaxy, ...
+└── 9. ArgoCD/
+    └── README.md               ← GitOps, Applications, sync, projects, ApplicationSet, hooks, RBAC, ...
 ```
 
 > **Note:** the numbers above indicate the recommended reading order; the actual folders on disk are named without the `N. ` prefix (`Git-Github/`, `Linux/`, `Networking/`, `Cloud-Engineering/`, `Docker/`, `Kubernetes/`, `7. Terraform/`).
@@ -239,6 +244,17 @@ The industry-standard agentless configuration management and automation tool for
 - **Ansible Basics** — installing the CLI, inventory (INI and YAML formats, group_vars, host_vars, dynamic inventory), ad-hoc commands (ping, shell, apt, copy, service), playbooks (plays, tasks, modules, loops, conditionals, tags, check mode), variables and facts (precedence, register, setup module, gather_facts), handlers (notify, listen, ordering), roles (directory structure, ansible-galaxy, requirements.yml), and Ansible Vault (encrypt, decrypt, vault IDs, CI/CD patterns).
 
 → [Open the Ansible notes](./8.%20Ansible/README.md)
+
+### ArgoCD
+
+The declarative GitOps continuous delivery tool for Kubernetes, keeping cluster state in sync with what is committed to Git.
+
+- **ArgoCD Fundamentals** — what ArgoCD is, GitOps principles (push vs pull), ArgoCD vs other CD tools (Flux, Jenkins, Spinnaker), and architecture (API server, repo server, application controller, Redis, Dex).
+- **ArgoCD Basics** — installing ArgoCD, accessing the UI and CLI, Applications, sync and health status (auto-sync, prune, self-heal), repositories and clusters, and AppProjects.
+- **ArgoCD Intermediate** — Helm and Kustomize, App of Apps, ApplicationSet, sync waves and hooks, rollback and Argo Rollouts, secrets management, RBAC and SSO, notifications and Image Updater, multi-cluster and HA, CI/CD integration, and best practices.
+- **Common Interview Questions** — 50 ArgoCD interview questions (10 Easy · 20 Medium · 20 Hard) from a DevOps interview perspective.
+
+→ [Open the ArgoCD notes](./9.%20ArgoCD/README.md)
 
 ---
 

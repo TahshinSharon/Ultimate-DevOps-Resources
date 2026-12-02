@@ -34,6 +34,8 @@
   <a href="../6. Kubernetes/README.md"><b>Kubernetes Notes</b></a>
   &nbsp;·&nbsp;
   <a href="../8. Ansible/README.md"><b>Ansible Notes</b></a>
+  &nbsp;·&nbsp;
+  <a href="../9. ArgoCD/README.md"><b>ArgoCD Notes</b></a>
 </p>
 
 ---
