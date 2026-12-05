@@ -1,4 +1,4 @@
-<h1 align="center">DevOps Preparation</h1>
+<h1 align="center">Ultimate DevOps Resources</h1>
 
 <p align="center">
   A personal knowledge base of notes, commands, and concepts<br>
@@ -7,9 +7,13 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible">
+  <img src="https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="ArgoCD">
 </p>
 
 <p align="center">
@@ -18,267 +22,222 @@
   <img src="https://img.shields.io/badge/Made%20For-DevOps%20Prep-orange?style=flat-square" alt="Made For">
 </p>
 
-<p align="center">
-  <a href="https://tahshinsharon.github.io/"><b>Visit My Portfolio</b></a>
-  &nbsp;·&nbsp;
-  <a href="./Git-Github/README.md"><b>Git &amp; GitHub Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./Linux/README.md"><b>Linux Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./Networking/README.md"><b>Networking Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./Cloud-Engineering/README.md"><b>Cloud Engineering Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./Docker/README.md"><b>Docker Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./Kubernetes/README.md"><b>Kubernetes Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./7. Terraform/README.md"><b>Terraform Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./8. Ansible/README.md"><b>Ansible Notes</b></a>
-  &nbsp;·&nbsp;
-  <a href="./9. ArgoCD/README.md"><b>ArgoCD Notes</b></a>
-</p>
-
 ---
 
 ## Table of Contents
 
-- [About This Repository](#about-this-repository)
+- [About](#about)
+- [Roadmap](#roadmap)
+- [Topic Details](#topic-details)
+- [How to Use This Repo](#how-to-use-this-repo)
 - [Repository Structure](#repository-structure)
-- [How to Read This Repo](#how-to-read-this-repo)
-- [Sections](#sections)
-  - [Git & GitHub](#git--github)
-  - [Linux](#linux)
-  - [Networking](#networking)
-  - [Cloud Engineering](#cloud-engineering)
-  - [Docker](#docker)
-  - [Kubernetes](#kubernetes)
-  - [Terraform](#terraform)
-  - [Ansible](#ansible)
-  - [ArgoCD](#argocd)
 - [Conventions](#conventions)
-- [Contributing / Personal Use](#contributing--personal-use)
+- [Contributing](#contributing)
 - [References](#references)
 
 ---
 
-## About This Repository
+## About
 
-This repo is my **DevOps learning journal** — a growing collection of focused notes on the tools and concepts that show up most often in real-world DevOps work and interviews. Every page follows the same template so revision feels predictable: a short concept intro, a **One Shot Revision** table for fast recall, then a deep dive on each command with syntax, options, examples, and gotchas.
+A **DevOps learning journal**: focused notes on the tools and concepts that show up most in real DevOps work and interviews. Each topic is one self-contained `README.md` with a short concept intro, a **One Shot Revision** table for fast recall, and deep dives with syntax, options, examples, and gotchas.
 
 **Why this exists:**
 
-- Force me to **explain** what I learn (the best way to retain it).
+- Force myself to **explain** what I learn, the best way to retain it.
 - Keep one searchable reference instead of scattered scratch notes.
 - Share the structure with anyone else preparing for DevOps roles.
+
+---
+
+## Roadmap
+
+Topics are numbered in the recommended reading order.
+
+| #   | Topic                                        | Focus                                                       |
+| --- | -------------------------------------------- | ----------------------------------------------------------- |
+| 1   | [Git & GitHub](./1.%20Git-Github/README.md)           | Version control, branching, PR workflow, `gh` CLI, Actions  |
+| 2   | [Linux](./2.%20Linux/README.md)                       | Shell, text processing, users, permissions, packages        |
+| 3   | [Networking](./3.%20Networking/README.md)             | OSI/TCP-IP, subnetting, routing, DNS, firewalls, tcpdump    |
+| 4   | [Cloud Engineering](./4.%20Cloud-Engineering/README.md) | AWS core services: IAM, S3, EC2, Lambda, ELB, RDS, CloudWatch |
+| 5   | [Docker](./5.%20Docker/README.md)                     | Containers, images, networking, Compose                     |
+| 6   | [Kubernetes](./6.%20Kubernetes/README.md)             | Cluster architecture, workloads, Services, Ingress          |
+| 7   | [Terraform](./7.%20Terraform/README.md)               | Infrastructure as Code: state, modules, workspaces          |
+| 8   | [Ansible](./8.%20Ansible/README.md)                   | Configuration management: inventory, playbooks, roles, Vault |
+| 9   | [ArgoCD](./9.%20ArgoCD/README.md)                     | GitOps delivery to Kubernetes                               |
+
+---
+
+## Topic Details
+
+<details>
+<summary><b>1. Git & GitHub</b></summary>
+
+- **Git Basics:** `init`, `clone`, `config`, `status`
+- **Working with Changes:** `add`, `commit`, `diff`, `log`, `.gitignore`
+- **Branching & Merging:** `branch`, `switch`, `merge`, `rebase`, `cherry-pick`
+- **Remote Repositories:** `remote`, `fetch`, `pull`, `push`, SSH vs HTTPS
+- **Undoing Changes:** `restore`, `reset`, `revert`, `clean`, `reflog`
+- **Stashing & Tagging:** `stash`, `tag`
+- **Advanced Git:** `bisect`, `blame`, `submodule`, `worktree`, hooks
+- **GitHub & Collaboration:** SSH keys, PR workflow, `gh` CLI, GitHub Actions, CI/CD concepts
+
+</details>
+
+<details>
+<summary><b>2. Linux</b></summary>
+
+- **Basic Commands:** `pwd`, `cd`, `ls`, `cp`, `mv`, `rm`, `find`, `man`
+- **Text Formatting:** pipes, redirection, `cut`, `sort`, `uniq`, `grep`, `wc`
+- **Advanced Text Formatting:** regular expressions, `vim`
+- **User Management:** `/etc/passwd`, `/etc/shadow`, `useradd`, `usermod`, `sudo`
+- **Permissions:** `rwx` bits, user/group/other, symbolic vs octal notation
+- **Packages:** `.rpm`/`.deb`/Snap/Flatpak, `yum`/`apt`, `tar`/`gzip`, compiling from source, building NGINX from source
+
+</details>
+
+<details>
+<summary><b>3. Networking</b></summary>
+
+- **Network Sharing:** `rsync`, simple HTTP server, NFS, Samba
+- **Fundamentals:** OSI/TCP-IP models, per-layer deep dives, IP addressing, DHCP, ports, ARP
+- **Subnetting:** subnet math, CIDR, VLSM, NAT (SNAT/DNAT/PAT/CGNAT), IPv6
+- **Routing:** longest-prefix match, static vs dynamic, RIP/OSPF/EIGRP/BGP, `ip route`, policy routing
+- **Configuration:** `ip`, `ifconfig`, `hostname`, `/etc/hosts`, `nmcli`
+- **Diagnostics:** `ping`, `traceroute`, `netstat`, `mtr`, `telnet`, `nc`
+- **DNS:** resolvers, record types, recursive vs iterative resolution, `dig`, `nslookup`, `host`
+- **Sockets & Ports:** `ss`, `lsof`
+- **HTTP & Transfer:** `curl`, `wget`
+- **Remote Access:** `ssh`, `scp`, `rsync`, SSH keys and config
+- **Firewall & Security:** `iptables`, `nftables`, `ufw`, `firewalld`
+- **Packet Analysis:** `tcpdump`, `wireshark`/`tshark`, `nmap`
+
+</details>
+
+<details>
+<summary><b>4. Cloud Engineering</b></summary>
+
+- **Foundations:** cloud service and deployment models, Shared Responsibility Model, AWS global infrastructure, Free Tier, pricing models
+- **Access:** Console, AWS CLI v2, SDKs, CloudShell, REST APIs, IaC
+- **Identity:** IAM users, groups, roles, policies, policy evaluation
+- **Storage:** S3 buckets, storage classes, security, lifecycle policies
+- **Compute:** EC2, AMIs, security groups, EBS, key pairs; Lambda functions, concurrency, versions, aliases
+- **Scaling & Traffic:** ELB (ALB/NLB/GWLB), target groups, health checks, Auto Scaling Groups and policies
+- **Databases:** RDS engines, backups, Multi-AZ, read replicas, Aurora
+- **Observability:** CloudWatch logs, metrics, alarms, dashboards, Log Insights
+
+</details>
+
+<details>
+<summary><b>5. Docker</b></summary>
+
+- **Fundamentals:** containers vs VMs, client/daemon/registry architecture
+- **Container Basics:** `run`, `ps`, `stop`, `exec`, `rm`, `ENTRYPOINT`
+- **Image Basics:** Dockerfile, `build`, tag, push, pull, layers and caching
+- **Containerizing a JavaScript App:** dev Dockerfile, bind mounts, multi-stage builds, `.dockerignore`
+- **Networking:** `bridge`, `host`, `none`, `overlay`, container DNS
+- **Multi-Container App:** PostgreSQL with named volumes, user-defined networks, migrations
+- **Docker Compose:** `compose.yaml`, `up`, `down`, `logs`, full-stack dev setup
+
+</details>
+
+<details>
+<summary><b>6. Kubernetes</b></summary>
+
+- **Fundamentals:** K8s vs Docker, control plane (API Server, etcd, Scheduler, Controller Manager), worker components (kubelet, kube-proxy, runtime)
+- **Basics:** clusters with kubeadm and kind, deploying with `kubectl`, inspecting pods and nodes, Services (ClusterIP, NodePort, LoadBalancer), Ingress
+
+</details>
+
+<details>
+<summary><b>7. Terraform</b></summary>
+
+- **Fundamentals:** Terraform vs CloudFormation/Ansible/Pulumi, workflow, HCL basics
+- **Basics:** CLI workflow, providers, resources, variables, outputs, state and S3 backend
+- **Intermediate:** data sources, locals, `count`/`for_each`/`lifecycle`, dynamic blocks, modules, workspaces, provisioners, CI/CD
+- **Interview Questions:** 50 questions (10 Easy, 20 Medium, 20 Hard)
+
+</details>
+
+<details>
+<summary><b>8. Ansible</b></summary>
+
+- **Fundamentals:** Ansible vs Puppet/Chef/SaltStack, agentless architecture, YAML basics
+- **Basics:** inventory, ad-hoc commands, playbooks, variables and facts, handlers, roles, `ansible-galaxy`, Vault
+
+</details>
+
+<details>
+<summary><b>9. ArgoCD</b></summary>
+
+- **Fundamentals:** GitOps principles, ArgoCD vs Flux/Jenkins/Spinnaker, architecture
+- **Basics:** installation, UI and CLI, Applications, sync and health, repositories, clusters, AppProjects
+- **Intermediate:** Helm/Kustomize, App of Apps, ApplicationSet, sync waves and hooks, Argo Rollouts, secrets, RBAC/SSO, notifications, multi-cluster, HA
+- **Interview Questions:** 50 questions (10 Easy, 20 Medium, 20 Hard)
+
+</details>
+
+---
+
+## How to Use This Repo
+
+Each topic README supports two reading modes:
+
+1. **Quick revision (5-10 min):** read the **One Shot Revision** table at the top of each subsection for a one-line summary of every command.
+2. **Deep dive:** click any entry in that table to jump to its full write-up.
+
+Each command entry follows the same layout:
+
+| Block              | What it gives you                                      |
+| ------------------ | ------------------------------------------------------ |
+| **Description**    | What the command does and when to use it               |
+| **Syntax**         | General form, including common flags                   |
+| **Common Options** | The flags you actually use in practice                 |
+| **Examples**       | Runnable snippets, each with a comment                 |
+| **Notes**          | Edge cases, related commands, gotchas                  |
+
+**Suggested flow:** skim a topic's Table of Contents, read its One Shot Revision, drill into what you don't know cold, then re-skim before an interview.
 
 ---
 
 ## Repository Structure
 
 ```
-DevOps-Preparation/
-├── README.md                   ← you are here
-├── 1. Git-Github/
-│   └── README.md               ← Git workflows, branching, GitHub & gh CLI, Actions, ...
-├── 2. Linux/
-│   └── README.md               ← Linux commands, text formating, user management, ...
-├── 3. Networking/
-│   └── README.md               ← OSI/TCP-IP, ip/ss/dig/curl/ssh, firewalls, packet capture, ...
-├── 4. Cloud-Engineering/
-│   └── README.md               ← AWS EC2 and other cloud services, concepts, and notes
-├── 5. Docker/
-│   └── README.md               ← Containers, images, Dockerfile, volumes, networks, Compose, ...
-├── 6. Kubernetes/
-│   └── README.md               ← Pods, Deployments, Services, Namespaces, kubectl, Helm, ...
-├── 7. Terraform/
-│   └── README.md               ← Providers, resources, variables, state, modules, workspaces, ...
-├── 8. Ansible/
-│   └── README.md               ← Inventory, ad-hoc commands, playbooks, roles, vault, galaxy, ...
-└── 9. ArgoCD/
-    └── README.md               ← GitOps, Applications, sync, projects, ApplicationSet, hooks, RBAC, ...
+Ultimate-DevOps-Resources/
+├── README.md
+├── 1. Git-Github/README.md
+├── 2. Linux/README.md
+├── 3. Networking/README.md
+├── 4. Cloud-Engineering/README.md
+├── 5. Docker/README.md
+├── 6. Kubernetes/README.md
+├── 7. Terraform/README.md
+├── 8. Ansible/README.md
+└── 9. ArgoCD/README.md
 ```
 
-> **Note:** the numbers above indicate the recommended reading order; the actual folders on disk are named without the `N. ` prefix (`Git-Github/`, `Linux/`, `Networking/`, `Cloud-Engineering/`, `Docker/`, `Kubernetes/`, `7. Terraform/`).
-
-Every topic folder holds a single `README.md` that acts as the full reference for that subject. New topics (Kubernetes, CI/CD, Terraform, etc.) will be added the same way — one folder, one self-contained `README.md`.
-
----
-
-## How to Read This Repo
-
-Each section README is structured for **two reading modes**:
-
-1. **Quick revision (5–10 min)** — open a section and read just the **One Shot Revision** table at the top of each subsection. It's a compact list of every command in that section with one-line descriptions.
-2. **Deep dive** — click any command in the One Shot Revision table to jump to its full entry: description, syntax, options table, examples, and notes.
-
-Inside every command entry you'll find:
-
-| Block            | What it gives you                                                    |
-| ---------------- | -------------------------------------------------------------------- |
-| **Description**  | One or two sentences on what the command does and when to use it.    |
-| **Syntax**       | The general form, including common flags.                            |
-| **Common Options** | Table of the flags you actually use in practice.                   |
-| **Examples**     | Runnable snippets with a comment explaining what each one does.      |
-| **Notes**        | Edge cases, related commands, and "gotchas" worth remembering.       |
-
-**Recommended path:**
-
-1. Skim a section's **Table of Contents** to see what's covered.
-2. Read the **One Shot Revision** table for a high-level map.
-3. Drill into the specific commands you don't already know cold.
-4. Come back and re-skim the One Shot Revision before an interview.
-
----
-
-## Sections
-
-### Git & GitHub
-
-Distributed version control plus the collaboration layer on top.
-
-- **Git Basics** — `init`, `clone`, `config`, `status`.
-- **Working with Changes** — `add`, `commit`, `diff`, `log`, `.gitignore`.
-- **Branching & Merging** — `branch`, `switch`, `merge`, `rebase`, `cherry-pick`.
-- **Remote Repositories** — `remote`, `fetch`, `pull`, `push`, SSH vs HTTPS.
-- **Undoing Changes** — `restore`, `reset`, `revert`, `clean`, `reflog`.
-- **Stashing & Tagging** — `stash`, `tag`.
-- **Advanced Git** — `bisect`, `blame`, `submodule`, `worktree`, hooks.
-- **GitHub & Collaboration** — SSH keys, PR workflow, `gh` CLI, GitHub Actions, CI/CD concepts.
-
-→ [Open the Git & GitHub notes](./Git-Github/README.md)
-
-### Linux
-
-Foundational shell skills — the bread and butter of any DevOps role.
-
-- **Basic Commands** — `pwd`, `cd`, `ls`, `cp`, `mv`, `rm`, `find`, `man`, ...
-- **Text-Formating** — pipes, redirection, `cut`, `sort`, `uniq`, `grep`, `wc`, ...
-- **Advanced Text-Formating** — regular expressions and the `vim` editor.
-- **User Management** — `/etc/passwd`, `/etc/shadow`, `useradd`, `usermod`, `sudo`, root.
-- **Permissions** — file permission bits (`rwx`), user/group/other classes, symbolic vs octal notation.
-- **Packages** — software distribution formats (`.rpm`, `.deb`, Snap, Flatpak), repositories, `tar`/`gzip`, dependency management, `rpm`/`dpkg`, `yum`/`apt`, compiling from source (`./configure && make && make install`), and building NGINX from source (deps, `--with-*` module flags, systemd unit, hot upgrade, dynamic modules).
-
-→ [Open the Linux notes](./Linux/README.md)
-
-### Networking
-
-The Linux networking stack and the tools used to inspect, configure, and troubleshoot it.
-
-- **Network Sharing** — file sharing overview, `rsync`, simple HTTP server, NFS, Samba.
-- **Networking Fundamentals** — network basics (components, LAN/WAN/WLAN, hosts & packets), OSI/TCP-IP models, per-layer deep-dives (application, transport, network, link), IP addressing, DHCP, ports, ARP.
-- **Subnetting** — subnets & broadcast domains, subnet math, mental-math cheats, CIDR & supernetting, IPv4 with VLSM, NAT (SNAT/DNAT/PAT/CGNAT), IPv6 (`/64`, SLAAC, NDP).
-- **Routing** — routing tables & longest-prefix match, path of a packet end-to-end, default gateway, static vs dynamic routing, routing protocols (RIP/OSPF/EIGRP/BGP), distance-vector (Bellman-Ford, split horizon), link-state (Dijkstra SPF, OSPF areas), BGP (path-vector, eBGP/iBGP, best-path selection), IGP vs EGP, Linux `ip route` & policy routing.
-- **Network Configuration** — `ip`, `ifconfig`, `hostname`, `/etc/hosts`, `nmcli`.
-- **Connectivity & Diagnostics** — `ping`, `traceroute`, `netstat`, `mtr`, `telnet`, `nc`.
-- **DNS Tools** — what DNS is, DNS components (resolvers, root/TLD/authoritative servers, records), DNS process (recursive + iterative), `/etc/hosts`, DNS setup, and lookup tools (`dig`, `nslookup`, `host`).
-- **Sockets & Ports** — `ss`, `lsof`.
-- **HTTP & Transfer Tools** — `curl`, `wget`.
-- **Remote Access** — `ssh`, `scp`, `rsync`, SSH keys & config.
-- **Firewall & Security** — `iptables`, `nftables`, `ufw`, `firewalld`.
-- **Packet Analysis** — `tcpdump`, `wireshark`/`tshark`, `nmap`.
-
-→ [Open the Networking notes](./Networking/README.md)
-
-### Cloud Engineering
-
-Cloud-native services on AWS (and equivalents on other providers) used to build, deploy, and scale infrastructure.
-
-- **Cloud Computing Models** — service models (IaaS, PaaS, SaaS, FaaS), deployment models (Public, Private, Hybrid, Multi-Cloud), and the AWS Shared Responsibility Model.
-- **AWS Global Infrastructure** — the physical and logical backbone of AWS — Regions, Availability Zones, Edge Locations, Local Zones, Wavelength Zones, Outposts, and how to choose the right Region.
-- **AWS Free Tier** — three offer types (Always Free, 12 Months Free, Trials), key service allowances, billing alerts, and a cleanup checklist to avoid unexpected charges.
-- **AWS Pricing Models** — On-Demand, Reserved Instances, Savings Plans, Spot Instances, Dedicated Hosts, and the cost tools used to estimate, monitor, and optimise spend.
-- **AWS Access Methods** — Management Console (browser GUI), AWS CLI v2 (install, configure, profiles, common commands), AWS SDKs (boto3 and others), CloudShell (browser-based pre-authenticated shell), raw REST APIs (SigV4 signing), and Infrastructure as Code (CloudFormation, CDK, Terraform).
-- **IAM (Identity and Access Management)** — the global identity plane for AWS — users, groups, roles, policies, trust relationships, and policy evaluation logic.
-- **Amazon S3** — object storage — buckets, objects, keys, storage classes (Standard, IA, Glacier, Intelligent-Tiering), security (bucket policies, encryption, Block Public Access), and lifecycle policies.
-- **Elastic Compute Cloud (EC2)** — resizable virtual servers in AWS — instances, AMIs, instance types, security groups, EBS volumes, key pairs, and SSH access.
-- **AWS Lambda** — serverless compute — functions, handlers, invocation types (synchronous, asynchronous, poll-based), runtimes, cold starts, concurrency (unreserved, reserved, provisioned), versions & aliases, async destinations & DLQ, Function URLs, VPC configuration, CloudWatch metrics, X-Ray tracing, and Lambda Insights.
-- **AWS CLI** — the command-line tool for AWS — installation and configuration, named profiles and credentials, output formats and JMESPath querying, common service commands (S3, EC2, IAM, Lambda), pagination, waiters, batch operations, scripting best practices, and credential security.
-- **CloudWatch** — AWS's native observability service — logs (log groups, streams, retention, filtering), metrics (built-in and custom), alarms (thresholds, actions, anomaly detection), dashboards (custom visualizations), and Log Insights (query language for log analysis).
-- **Elastic Load Balancer (ELB)** — managed traffic distribution across backends — load balancer types (ALB Layer 7, NLB Layer 4, GWLB Layer 3, CLB legacy), listeners and routing rules, target groups (instance / IP / Lambda), health checks, sticky sessions, and SSL/TLS termination with ACM.
-- **Auto Scaling** — Amazon EC2 Auto Scaling — Auto Scaling Groups (min/desired/max, multi-AZ distribution, ELB attachment), Launch Templates vs Launch Configurations, scaling policies (target tracking, step, simple, predictive), scheduled actions, lifecycle hooks, health checks and automatic instance replacement, and best practices (warm pools, mixed instances/Spot, scale-in protection).
-- **RDS Basics** — Amazon Relational Database Service — database engines (MySQL, PostgreSQL, MariaDB, Aurora), creating and connecting to an RDS instance, automated backups and manual snapshots, Multi-AZ high availability with automatic failover, Read Replicas for read scaling, security hardening (VPC, subnet groups, security groups, encryption at rest and in transit), Parameter Groups for engine tuning, monitoring with CloudWatch metrics and Performance Insights, and Aurora RDS (distributed storage architecture, cluster endpoints, Serverless v2, Global Database, and Backtrack).
-
-→ [Open the Cloud Engineering notes](./Cloud-Engineering/README.md)
-
-### Docker
-
-The container platform for packaging applications with their dependencies into portable, isolated runtimes.
-
-- **Docker Fundamentals** — what Docker is, containers vs virtual machines, Docker architecture (client / daemon / registry), images, containers, and registries.
-- **Container Basics** — `docker run`, port publishing (`-p`), detached mode (`-d`), listing containers (`docker ps`/`docker ps -a`), naming and renaming (`--name`, `docker rename`), stopping and killing (`docker stop`/`docker kill`), restarting (`docker restart`), staging without running (`docker create`), removing dangling containers (`docker rm`, `docker container prune`), interactive mode (`-it`), executing commands (`docker exec`), and working with executable images (`ENTRYPOINT`).
-- **Image Basics** — end-to-end image creation workflow: write a Dockerfile, build (`docker build`), verify locally (`docker image ls`), tag for a registry (`docker image tag`), push (`docker push`), pull on another machine (`docker pull`), and clean up (`docker image rm`/`prune`); tag anatomy, semantic versioning patterns, multi-registry tagging (Docker Hub, GHCR, ECR), mutable vs immutable tag references; listing images with filters and format templates, inspecting metadata and layer history, removing single/multiple images, and bulk cleanup with `docker image prune`; understanding image layers — read-only layer stack, copy-on-write container layer, `docker image history`, layer caching and instruction ordering for fast builds.
-- **How to Containerize a JavaScript Application** — writing a development Dockerfile with a non-root user; enabling hot reload with bind mounts; protecting `node_modules` with anonymous volumes; shipping a lean production image using multi-stage builds (`node` builder → `nginx` runtime); and excluding unnecessary files with `.dockerignore`.
-- **Docker Networking** — network drivers (`bridge`, `host`, `none`, `overlay`), `docker network` commands, and container-to-container DNS.
-- **How to Containerize a Multi-Container JavaScript Application** — running a PostgreSQL database container with a named volume; checking logs; creating a user-defined network; writing a multi-stage Dockerfile for a Node.js API; running migrations with `docker exec`; and automating the full lifecycle with shell scripts.
-- **How to Compose Projects Using Docker-Compose** — `compose.yaml` structure and per-service keys; starting (`docker compose up`), listing (`docker compose ps`), exec-ing into (`docker compose exec`), and logging (`docker compose logs`) services; `stop` vs `down` vs `down --volumes`; composing the hello-dock full-stack app for development with bind mounts and anonymous volumes.
-
-→ [Open the Docker notes](./Docker/README.md)
-
-### Kubernetes
-
-The container orchestration platform for deploying, scaling, and managing containerized applications across a cluster.
-
-- **Kubernetes Fundamentals** — what Kubernetes is, K8s vs Docker, cluster architecture, control plane (API Server, etcd, Scheduler, Controller Manager), worker node components (kubelet, kube-proxy, container runtime).
-- **Kubernetes Basics** — creating a cluster with **kubeadm** (production / VMs) and **kind** (local development / CI), deploying and managing apps with kubectl, viewing pods and nodes for inspection and debugging, exposing apps via Services (ClusterIP, NodePort, LoadBalancer) and Ingress.
-
-→ [Open the Kubernetes notes](./Kubernetes/README.md)
-
-### Terraform
-
-The industry-standard Infrastructure as Code tool for provisioning cloud resources declaratively across any provider.
-
-- **Terraform Fundamentals** — what Terraform is, Terraform vs other IaC tools (CloudFormation, Ansible, Pulumi), how Terraform works (write → init → plan → apply → destroy), and HCL basics (blocks, arguments, data types, references).
-- **Terraform Basics** — installing the CLI, the core workflow (`init`, `validate`, `fmt`, `plan`, `apply`, `destroy`), providers (plugins, authentication, multi-provider), resources (block syntax, common AWS resources, implicit and explicit dependencies), variables and outputs (types, `.tfvars`, environment variables, sensitive outputs), and Terraform state (local vs remote, S3 backend, state commands, best practices).
-- **Terraform Intermediate** — data sources, locals, meta-arguments (`count`, `for_each`, `lifecycle`), expressions and functions, dynamic blocks, modules, workspaces, provisioners, CI/CD pipelines, and best practices.
-- **Common Interview Questions** — 50 Terraform interview questions (10 Easy · 20 Medium · 20 Hard) from a DevOps interview perspective.
-
-→ [Open the Terraform notes](./7.%20Terraform/README.md)
-
-### Ansible
-
-The industry-standard agentless configuration management and automation tool for configuring systems, deploying applications, and orchestrating multi-tier workflows.
-
-- **Ansible Fundamentals** — what Ansible is, Ansible vs other config management tools (Puppet, Chef, SaltStack), how Ansible works (agentless SSH push-based architecture), and YAML basics (data types, lists, dicts, indentation rules).
-- **Ansible Basics** — installing the CLI, inventory (INI and YAML formats, group_vars, host_vars, dynamic inventory), ad-hoc commands (ping, shell, apt, copy, service), playbooks (plays, tasks, modules, loops, conditionals, tags, check mode), variables and facts (precedence, register, setup module, gather_facts), handlers (notify, listen, ordering), roles (directory structure, ansible-galaxy, requirements.yml), and Ansible Vault (encrypt, decrypt, vault IDs, CI/CD patterns).
-
-→ [Open the Ansible notes](./8.%20Ansible/README.md)
-
-### ArgoCD
-
-The declarative GitOps continuous delivery tool for Kubernetes, keeping cluster state in sync with what is committed to Git.
-
-- **ArgoCD Fundamentals** — what ArgoCD is, GitOps principles (push vs pull), ArgoCD vs other CD tools (Flux, Jenkins, Spinnaker), and architecture (API server, repo server, application controller, Redis, Dex).
-- **ArgoCD Basics** — installing ArgoCD, accessing the UI and CLI, Applications, sync and health status (auto-sync, prune, self-heal), repositories and clusters, and AppProjects.
-- **ArgoCD Intermediate** — Helm and Kustomize, App of Apps, ApplicationSet, sync waves and hooks, rollback and Argo Rollouts, secrets management, RBAC and SSO, notifications and Image Updater, multi-cluster and HA, CI/CD integration, and best practices.
-- **Common Interview Questions** — 50 ArgoCD interview questions (10 Easy · 20 Medium · 20 Hard) from a DevOps interview perspective.
-
-→ [Open the ArgoCD notes](./9.%20ArgoCD/README.md)
+One folder per topic, one self-contained `README.md` per folder. The numeric prefix is the reading order.
 
 ---
 
 ## Conventions
 
-A few patterns I follow throughout the repo so things stay consistent:
-
-- **Markdown only** — no slide decks or PDFs; everything is plain text so it diffs cleanly in Git.
-- **GitHub-flavored Markdown** — tables, fenced code blocks (` ```bash `), and anchor links.
-- **Bold for emphasis**, _italics_ for terms being defined, `inline code` for commands and paths.
-- **Imperative, present-tense** descriptions ("Print the working directory", not "This will print...").
-- **Examples are runnable** — every snippet should be safe to copy-paste into a terminal.
-- **Notes call out gotchas** — anything destructive, surprising, or commonly forgotten lives at the bottom of an entry under **Notes**.
-- **Commit messages follow `Type: Subject`** — e.g. `Chore: Complete User Management section`, `Fix: Correct grep example`.
+- **Markdown only:** plain text that diffs cleanly in Git.
+- **GitHub-flavored Markdown:** tables, fenced code blocks, anchor links.
+- **Bold** for emphasis, _italics_ for terms being defined, `inline code` for commands and paths.
+- **Imperative, present tense:** "Print the working directory", not "This will print...".
+- **Runnable examples:** every snippet is safe to copy into a terminal.
+- **Gotchas in Notes:** anything destructive or easy to forget goes under **Notes**.
+- **Commit messages:** `Type: Subject`, e.g. `Chore: Complete User Management section`.
 
 ---
 
-## Contributing / Personal Use
+## Contributing
 
-This is primarily a **personal learning repo**, but feel free to:
+Primarily a personal learning repo, but you are welcome to:
 
-- Fork it and adapt the structure for your own DevOps prep.
-- Open an issue if you spot a factual mistake or a broken link.
-- Suggest a new section via a pull request — keep the same structure (One Shot Revision + per-command entries).
+- Fork it and adapt the structure for your own prep.
+- Open an issue for a factual mistake or broken link.
+- Open a pull request for a new section, keeping the same structure (One Shot Revision plus per-command entries).
 
 ---
 
@@ -294,15 +253,12 @@ This is primarily a **personal learning repo**, but feel free to:
 ---
 
 <p align="center">
-  <sub>Built and maintained by <b>Tahshin Sharon</b></sub>
-</p>
-
-<p align="center">
-  <a href="https://tahshinsharon.github.io/"><b>Visit My Portfolio</b></a>
+  <sub>Built and maintained by <b>Tahshin Sharon</b></sub><br>
+  <a href="https://tahshinsharon.github.io/"><b>Portfolio</b></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/TahshinSharon"><b>GitHub</b></a>
 </p>
 
 <p align="center">
-  <sub>If this helped you, consider giving the repo a star — it keeps me writing.</sub>
+  <sub>If this helped you, consider giving the repo a star.</sub>
 </p>
